@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Best Before: what has gone off in your project?</title><meta name="description" content="See the packages of any JavaScript project as food in a fridge: fresh, past its date, discontinued or gone off.">
+<link rel="icon" href="food/tomato_bad.webp"><link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>What has gone off in your project?</h1><p>Software is made with packages from other people. Like food, they do not stay fresh.</p>
+<form id="form"><label for="repo">Open the fridge of a GitHub project</label><div><input id="repo" placeholder="owner/name" autocomplete="off" autocapitalize="off" spellcheck="false"><button>Open</button></div><p><button type="button" class="link" id="pick">Choose package.json</button><button type="button" class="link" id="sample">Back to the example</button></p><input type="file" id="file" accept=".json,.lock" multiple hidden></form></header>
+<main><section id="fridge" aria-label="Fridge"><p id="status" role="status"></p><div id="shelves"></div></section>
+<aside id="door" aria-live="polite"><div id="note"></div></aside></main>
+<footer><p>Known issues come from <a href="https://osv.dev">OSV</a> and versions from npm. Only the packages a project uses directly are checked. This is a first look, not a security review. <a href="https://github.com/ucagriyildirim/best-before">Code on GitHub</a></p></footer>
+<script src="sample.js"></script><script src="fridge.js"></script></body></html>
